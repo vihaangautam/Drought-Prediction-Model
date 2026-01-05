@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 import os
 
 # Load and Preprocess
-df = pd.read_csv("/Users/kranthikuamarchowdary/Desktop/Research/Minor/Image Processing/processed_drought_data.csv")
+df = pd.read_csv("processed_drought_data.csv")
 df['Date'] = pd.to_datetime(df['Date'], format='%m/%d/%y')
 df = df.sort_values('Date')
 data = df[['NDVI', 'SMI', 'Avg_rainfall']].values
